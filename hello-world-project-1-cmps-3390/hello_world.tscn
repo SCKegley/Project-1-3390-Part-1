@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbksbwrfbtxf"]
+
+[ext_resource type="Script" uid="uid://cmoyg33yfvgbo" path="res://hello_world.gd" id="1_kqpgu"]
+[ext_resource type="Texture2D" uid="uid://b1fon37uv0er1" path="res://world-png-globe-with-hands-free-png-images-2.png" id="2_gngqb"]
+
+[node name="HelloWorld" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kqpgu")
+
+[node name="WorldPngGlobeWithHandsFreePngImages2" type="Sprite2D" parent="."]
+position = Vector2(578.5, 326)
+scale = Vector2(3.85, 2.050633)
+texture = ExtResource("2_gngqb")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 281.0
+offset_top = 52.0
+offset_right = 846.0
+offset_bottom = 189.0
+theme_override_font_sizes/font_size = 100
+text = "Hello World"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 213.0
+offset_right = 771.0
+offset_bottom = 313.0
+text = "HIT THIS OK!"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
